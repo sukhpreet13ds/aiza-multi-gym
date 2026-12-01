@@ -1,0 +1,508 @@
+/* EXTRA EXTRA LARGE DESKTOPS */
+@media (max-width: 1800px) {}
+
+/* EXTRA LARGE DESKTOPS */
+@media (min-width: 1440px) and (max-width: 1799px) {}
+
+/* LARGE DESKTOPS */
+@media (min-width: 1200px) and (max-width: 1439px) {}
+
+/* 2. MINI DESKTOPS & LANDSCAPE TABLETS (Together) */
+@media (min-width: 992px) and (max-width: 1199px) {
+    .hero-title {
+        font-size: 48px;
+    }
+
+    .section-title-dark,
+    .section-title-light {
+        font-size: 34px;
+    }
+
+    .plan-title {
+        font-size: 40px;
+    }
+
+    .service-title {
+        font-size: 36px;
+    }
+}
+
+/* 3. PORTRAIT TABLETS (Separate) */
+@media (min-width: 577px) and (max-width: 991px) {
+    .nav-logo img {
+        height: 90px;
+    }
+
+    .nav-links,
+    .nav-cta {
+        display: none;
+    }
+
+    .nav-container {
+        position: relative;
+    }
+
+    .burger-btn {
+        display: block;
+        position: absolute;
+        right: 24px;
+        top: 50%;
+        transform: translateY(-50%);
+    }
+
+    .hero-section {
+        background: url('../assets/heroBGmobile.webp') center center / cover no-repeat;
+    }
+
+    .hero-title {
+        font-size: 60px;
+    }
+
+    .category-grid,
+    .process-grid,
+    .service-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .category-image-box {
+        order: -1;
+    }
+
+    .carousel-track {
+        grid-auto-columns: calc((100% - 20px) / 2);
+    }
+
+    .walk-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .trust-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .setups-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .reviews-row {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-main {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .section-title-dark,
+    .section-title-light,
+    .plan-title,
+    .service-title,
+    .setups-title {
+        font-size: 40px;
+    }
+
+    .section-subtitle-dark,
+    .section-subtitle-light,
+    .plan-subtitle,
+    .footer-address-card p {
+        font-size: 14px;
+    }
+
+    .category-point h3 {
+        font-size: 26px;
+    }
+
+    .walk-overlay h3 {
+        font-size: 38px;
+    }
+
+    .btn-primary,
+    .service-subtitle,
+    .btn-dark {
+        font-size: 16px;
+    }
+
+    .accordion-header {
+        font-size: 24px;
+    }
+
+    .trust-title,
+    .footer-address-card h3 {
+        font-size: 36px;
+    }
+
+    .setup-number {
+        font-size: 30px;
+    }
+
+    .footer-logo {
+        height: 110px;
+    }
+
+    .footer-heading {
+        font-size: 42px;
+    }
+
+    .footer-phone {
+        font-size: 25px;
+    }
+
+    .directions-link {
+        font-size: 15px;
+    }
+    .footer-bottom {
+font-size: 11px;
+    }
+    .footer-email {
+
+font-size: 16px;
+    }
+}
+
+/* 4. MOBILE (Separate) */
+@media (max-width: 576px) {
+    .container {
+        padding: 0 16px;
+    }
+
+    /* Navbar: Logo centered, burger on right */
+    .nav-links,
+    .nav-cta {
+        display: none;
+    }
+
+    .nav-container {
+        position: relative;
+        justify-content: space-between;
+    }
+
+    .nav-logo img {
+        height: 72px;
+    }
+
+    .burger-btn {
+        display: block;
+        position: absolute;
+        right: 16px;
+        top: 50%;
+        transform: translateY(-50%);
+    }
+
+    /* Hero */
+    .hero-section {
+        min-height: 75vh;
+        background: url('../assets/heroBGmobile.webp') center center / cover no-repeat;
+    }
+
+    .hero-overlay {
+        background: linear-gradient(180deg, rgba(0, 0, 0, 0.55) 0%, rgba(0, 0, 0, 0.85) 100%);
+    }
+
+    .hero-title {
+        font-size: 58px;
+    }
+
+    .hero-subtitle {
+        font-size: 16px;
+    }
+
+    /* Section Headers */
+    .section-header-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+        margin-bottom: 24px;
+    }
+
+    .section-title-dark,
+    .section-title-light {
+        font-size: 28px;
+    }
+
+    /* Product Category: Image above, points below */
+    .category-section {
+        padding: 56px 0;
+    }
+
+    .category-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .category-image-box {
+        order: -1;
+        min-height: 190px;
+    }
+
+    .category-point {
+        padding: 18px 20px;
+    }
+
+    /* Browse Product Series & Trending Products: Horizontal swipe + mid-corner arrows */
+    .dark-carousel-section {
+        padding: 56px 0 40px;
+    }
+
+    .trending-section {
+        padding: 48px 0 60px;
+    }
+
+    .desktop-arrows {
+        display: none;
+    }
+
+    .carousel-wrapper {
+        overflow: visible;
+    }
+
+    .carousel-track {
+        display: flex;
+        gap: 14px;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        transform: none !important;
+    }
+
+    .carousel-track::-webkit-scrollbar {
+        display: none;
+    }
+
+    .product-card {
+        flex: 0 0 72%;
+        scroll-snap-align: start;
+    }
+
+    .mobile-mid-arrow {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        position: absolute;
+        top: 42%;
+        transform: translateY(-50%);
+        width: 34px;
+        height: 34px;
+        border-radius: 50%;
+        background-color: rgba(0, 0, 0, 0.72);
+        border: 1px solid rgba(255, 255, 255, 0.35);
+        color: var(--white);
+        font-size: 13px;
+        z-index: 5;
+        cursor: pointer;
+    }
+
+    .mobile-mid-arrow.left {
+        left: 6px;
+    }
+
+    .mobile-mid-arrow.right {
+        right: 6px;
+    }
+
+    /* Walk1 & Walk2: Vertical stack */
+    .walk-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .walk-overlay {
+        padding: 20px;
+    }
+
+    .walk-overlay h3 {
+        font-size: 24px;
+    }
+
+    /* Plan Banner */
+    .plan-banner-section {
+        padding: 64px 0;
+    }
+
+    .plan-title {
+        font-size: 32px;
+    }
+
+    /* Our Process */
+    .process-section {
+        padding: 56px 0;
+    }
+
+    .process-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    /* Service Section */
+    .service-section {
+        padding: 56px 0;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .service-title {
+        font-size: 32px;
+    }
+
+    /* Trust Section */
+    .trust-section {
+        padding: 56px 0;
+    }
+
+    .trust-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .trust-title {
+        font-size: 30px;
+    }
+
+    /* Setups Section (2x2) */
+    .setups-section {
+        padding: 56px 0;
+    }
+
+    .setups-title {
+        font-size: 26px;
+    }
+
+    .setups-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    /* Gallery Section (1x1) */
+    .gallery-section {
+        padding: 56px 0;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .gallery-item.span-2 {
+        grid-column: span 1;
+    }
+
+    /* Google Reviews (Horizontal Swipeable + Marquee) */
+    .reviews-section {
+        padding: 56px 0;
+    }
+
+    .reviews-marquee-wrap {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+    }
+
+    .reviews-marquee-wrap::-webkit-scrollbar {
+        display: none;
+    }
+
+    .reviews-row {
+        display: flex;
+        width: max-content;
+        gap: 14px;
+    }
+
+    .review-card {
+        flex: 0 0 260px;
+        width: 260px;
+    }
+
+    /* Footer */
+    .footer-section {
+        padding: 56px 0 24px;
+    }
+
+    .footer-main {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 32px;
+        padding-bottom: 36px;
+    }
+
+    .footer-heading {
+        font-size: 34px;
+    }
+
+    .footer-address-card {
+        max-width: 100%;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .btn-primary,
+    .btn-dark {
+        font-size: 16px;
+    }
+
+    .section-subtitle-dark {
+        font-size: 16px;
+    }
+
+    .category-point h3 {
+        font-size: 26px;
+    }
+
+    .accordion-header {
+        font-size: 22px;
+    }
+
+    .accordion-body p {
+        font-size: 14px;
+    }
+
+    .service-subtitle,
+    .gallery-caption {
+        font-size: 16px;
+    }
+
+    .trust-caption {
+        font-size: 15px;
+    }
+
+    .setup-number {
+        font-size: 30px;
+    }
+
+    .footer-logo {
+        height: 110px;
+    }
+
+    .footer-phone {
+        font-size: 26px;
+    }
+
+    .footer-address-card h3 {
+        font-size: 36px;
+    }
+
+    .footer-address-card p {
+        font-size: 14px;
+    }
+
+    .footer-bottom {
+        font-size: 13px;
+        display: flex;
+        align-items: center;
+    }
+
+    .directions-link {
+        font-size: 16px;
+    }
+}

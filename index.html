@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aiza Multi Gym</title>
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="stylesheet" href="style/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR & HERO SECTION ================= -->
+    <header class="hero-section">
+        <div class="hero-overlay"></div>
+
+        <nav class="navbar">
+            <div class="container nav-container">
+                <a href="#" class="nav-logo">
+                    <img src="assets/aizaLogo.png" alt="Aiza Multi Gym Logo">
+                </a>
+
+                <ul class="nav-links">
+                    <li><a href="#about">About us</a></li>
+                    <li><a href="#equipment">Equipment</a></li>
+                    <li><a href="#packages">Gym Packages</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#visit">Visit us</a></li>
+                </ul>
+
+                <a href="tel:+919811442214" class="nav-cta">Call +91 98114 42214</a>
+
+                <button class="burger-btn" id="burgerBtn" aria-label="Open menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Full-screen Mobile Menu Panel (Top to Bottom) -->
+        <div class="mobile-menu" id="mobileMenu">
+            <div class="mobile-menu-header">
+                <a href="#" class="mobile-menu-logo">
+                    <img src="assets/aizaLogo.png" alt="Aiza Multi Gym Logo">
+                </a>
+                <button class="close-menu-btn" id="closeMenuBtn" aria-label="Close menu">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <ul class="mobile-nav-links">
+                <li><a href="#about">About us</a></li>
+                <li><a href="#equipment">Equipment</a></li>
+                <li><a href="#packages">Gym Packages</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#visit">Visit us</a></li>
+            </ul>
+            <a href="tel:+919811442214" class="mobile-nav-cta">Call +91 98114 42214</a>
+        </div>
+
+        <div class="container hero-content">
+            <div class="hero-text-box">
+                <p class="hero-eyebrow">
+                    <span class="eyebrow-line"></span>
+                    GYM EQUIPMENT THAT'S BUILT FOR IT
+                </p>
+                <h1 class="hero-title">
+                    Build your <br>
+                    <span class="highlight-italic">training floor.</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Strength, cardio and free weights for your gym. Equipment selection and service in Hindupur.
+                </p>
+                <a href="#equipment" class="btn-primary">Browse equipment</a>
+            </div>
+        </div>
+
+        <div class="hero-bottom-bar container">
+            <div class="container hero-bottom-container">
+                <span>Aiza Multi Gym</span>
+                <span>Hindupur, Andhra Pradesh</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= PRODUCT CATEGORY SECTION ================= -->
+    <section class="category-section" id="equipment">
+        <div class="container">
+            <div class="section-header-row">
+                <h2 class="section-title-dark">Product category</h2>
+                <p class="section-subtitle-dark">Select a category to explore equipment for your floor</p>
+            </div>
+
+            <div class="category-grid">
+                <div class="category-points">
+                    <div class="category-point active" data-image="assets/product11.png">
+                        <h3>Strength machines</h3>
+                        <p>Plate-loaded &amp; selectorized machines</p>
+                    </div>
+                    <div class="category-point" data-image="assets/product22.jpg">
+                        <h3>Cardio equipment</h3>
+                        <p>Treadmills, cycles &amp; steppers</p>
+                    </div>
+                    <div class="category-point" data-image="assets/product33.jpg">
+                        <h3>Free weights</h3>
+                        <p>Dumbbells, barbells &amp; racks</p>
+                    </div>
+                </div>
+
+                <div class="category-image-box">
+                    <img src="assets/product11.png" alt="Product Category" id="categoryPreviewImg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= BROWSE PRODUCT SERIES SECTION ================= -->
+    <section class="dark-carousel-section">
+        <div class="container">
+            <div class="section-header-row dark-header">
+                <div>
+                    <h2 class="section-title-light">Browse product series</h2>
+                    <p class="section-subtitle-light">Explore our equipment series, built for commercial gyms and home setups.</p>
+                </div>
+                <div class="carousel-arrows desktop-arrows">
+                    <button class="arrow-btn" id="seriesPrev" aria-label="Previous series">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+                    <button class="arrow-btn" id="seriesNext" aria-label="Next series">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="carousel-wrapper">
+                <button class="mobile-mid-arrow left" id="seriesMobilePrev" aria-label="Previous series">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <div class="carousel-track" id="seriesTrack">
+                    <div class="product-card">
+                        <div class="card-img-box">
+                            <img src="assets/browser1.png" alt="Fuzion Series">
+                        </div>
+                        <p class="card-title">Fuzion Series</p>
+                    </div>
+                    <div class="product-card">
+                        <div class="card-img-box">
+                            <img src="assets/browser2.png" alt="Galaxy Series">
+                        </div>
+                        <p class="card-title">Galaxy Series</p>
+                    </div>
+                    <div class="product-card">
+                        <div class="card-img-box">
+                            <img src="assets/browser3.png" alt="Prestige Series">
+                        </div>
+                        <p class="card-title">Prestige Series</p>
+                    </div>
+                    <div class="product-card">
+                        <div class="card-img-box">
+                            <img src="assets/browser4.png" alt="Endurance Series">
+                        </div>
+                        <p class="card-title">Endurance Series</p>
+                    </div>
+                    <div class="product-card">
+                        <div class="card-img-box">
+                            <img src="assets/browser5.webp" alt="Elite Series">
+                        </div>
+                        <p class="card-title">Elite Series</p>
+                    </div>
+                    <div class="product-card">
+                        <div class="card-img-box">
+                            <img src="assets/browser6.jpg" alt="Pro Series">
+                        </div>
+                        <p class="card-title">Pro Series</p>
+                    </div>
+                </div>
+                <button class="mobile-mid-arrow right" id="seriesMobileNext" aria-label="Next series">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= TWO BIG IMAGES SECTION ================= -->
+    <section class="walk-section" id="gallery">
+        <div class="container">
+            <div class="walk-grid">
+                <div class="walk-card">
+                    <img src="assets/walk1.png" alt="Legendary Series">
+                    <div class="walk-overlay">
+                        <h3>Legendary Series</h3>
+                        <p>Commercial strength machines</p>
+                    </div>
+                </div>
+                <div class="walk-card">
+                    <img src="assets/walk2.png" alt="Treadmills">
+                    <div class="walk-overlay">
+                        <h3>Treadmills</h3>
+                        <p>Commercial cardio machines</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= TRENDING PRODUCTS SECTION ================= -->
+    <section class="dark-carousel-section trending-section">
+        <div class="container">
+            <div class="section-header-row dark-header">
+                <div>
+                    <h2 class="section-title-light">Trending products</h2>
+                    <p class="section-subtitle-light">Explore our popular equipment, built for commercial gyms and home setups.</p>
+                </div>
+                <div class="carousel-arrows desktop-arrows">
+                    <button class="arrow-btn" id="trendingPrev" aria-label="Previous trending">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+                    <button class="arrow-btn" id="trendingNext" aria-label="Next trending">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="carousel-wrapper">
+                <button class="mobile-mid-arrow left" id="trendingMobilePrev" aria-label="Previous trending">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <div class="carousel-track" id="trendingTrack">
+                    <div class="product-card">
+                        <div class="card-img-box">
+                            <img src="assets/trending1.png" alt="Treadmill M900">
+                        </div>
+                        <p class="card-title">Treadmill M900</p>
+                    </div>
+                    <div class="product-card">
+                        <div class="card-img-box">
+                            <img src="assets/trending2.png" alt="Stair Climber">
+                        </div>
+                        <p class="card-title">Stair Climber</p>
+                    </div>
+                    <div class="product-card">
+                        <div class="card-img-box">
+                            <img src="assets/trending3.png" alt="Elliptical E500">
+                        </div>
+                        <p class="card-title">Elliptical E500</p>
+                    </div>
+                    <div class="product-card">
+                        <div class="card-img-box">
+                            <img src="assets/trending4.png" alt="Chest Press Machine">
+                        </div>
+                        <p class="card-title">Chest Press Machine</p>
+                    </div>
+                    <div class="product-card">
+                        <div class="card-img-box">
+                            <img src="assets/trending5.jpg" alt="Commercial Runner">
+                        </div>
+                        <p class="card-title">Commercial Runner</p>
+                    </div>
+                    <div class="product-card">
+                        <div class="card-img-box">
+                            <img src="assets/trending6.jpg" alt="Pro Stepper">
+                        </div>
+                        <p class="card-title">Pro Stepper</p>
+                    </div>
+                </div>
+                <button class="mobile-mid-arrow right" id="trendingMobileNext" aria-label="Next trending">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FULL WIDTH BANNER SECTION ================= -->
+    <section class="plan-banner-section" id="packages">
+        <div class="plan-overlay"></div>
+        <div class="container plan-content">
+            <p class="plan-eyebrow">
+                <span class="eyebrow-line"></span>
+                GYM LAYOUT &amp; EQUIPMENT PLANNING
+            </p>
+            <h2 class="plan-title">
+                Plan your gym <br>
+                around your space.
+            </h2>
+            <p class="plan-subtitle">
+                Start with your floor dimensions, training goals and budget.
+Bring a plan to our Hindupur team or share it on WhatsApp.
+            </p>
+            <a href="#visit" class="btn-primary">Discuss your space</a>
+        </div>
+    </section>
+
+    <!-- ================= OUR PROCESS SECTION ================= -->
+    <section class="process-section" id="about">
+        <div class="container">
+            <div class="section-header-row">
+                <h2 class="section-title-dark">Our process</h2>
+                <p class="section-subtitle-dark">From initial consultation to equipment support</p>
+            </div>
+
+            <div class="process-grid">
+                <div class="process-image-box">
+                    <img src="assets/process11.png" alt="Our Process" id="processPreviewImg">
+                </div>
+
+                <div class="process-accordions">
+                    <div class="accordion-item active" data-image="assets/process11.png">
+                        <button class="accordion-header">
+                            <span class="acc-title-wrap">
+                                <span class="acc-num">01</span>
+                                Consultation
+                            </span>
+                            <i class="fa-solid fa-minus acc-icon"></i>
+                        </button>
+                        <div class="accordion-body">
+                            <p>Tell us about your training space, the equipment you're looking for, and your budget. We'll help you find a starting point.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item" data-image="assets/process22.png">
+                        <button class="accordion-header">
+                            <span class="acc-title-wrap">
+                                <span class="acc-num">02</span>
+                                Equipment selection
+                            </span>
+                            <i class="fa-solid fa-plus acc-icon"></i>
+                        </button>
+                        <div class="accordion-body">
+                            <p>We recommend the right mix of strength machines, cardio units, and free weights tailored to your floor plan and member goals.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item" data-image="assets/process33.png">
+                        <button class="accordion-header">
+                            <span class="acc-title-wrap">
+                                <span class="acc-num">03</span>
+                                Installation
+                            </span>
+                            <i class="fa-solid fa-plus acc-icon"></i>
+                        </button>
+                        <div class="accordion-body">
+                            <p>Our team delivers, assembles, and calibrates every machine on-site so your training floor is ready for day one.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item" data-image="assets/process44.png">
+                        <button class="accordion-header">
+                            <span class="acc-title-wrap">
+                                <span class="acc-num">04</span>
+                                Support
+                            </span>
+                            <i class="fa-solid fa-plus acc-icon"></i>
+                        </button>
+                        <div class="accordion-body">
+                            <p>Ongoing maintenance, spare parts, and quick technical assistance in Srinagar to keep your equipment running smoothly.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= NEED A MACHINE LOOKED AT SECTION ================= -->
+    <section class="service-section" id="visit">
+        <div class="container">
+            <div class="service-grid">
+                <div class="service-content">
+                    <p class="service-eyebrow">EQUIPMENT SERVICE</p>
+                    <h2 class="service-title">Need a machine<br>looked at?</h2>
+                    <p class="service-subtitle">
+                        Send the machine model, a photo, and a short description of the issue directly to our service team.
+                    </p>
+                    <a href="https://wa.me/919811442214" target="_blank" rel="noopener noreferrer" class="btn-dark">
+                        Request service on WhatsApp
+                    </a>
+                </div>
+
+                <div class="service-image-box">
+                    <img src="assets/needRight.png" alt="Machine Service">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= TRUST SECTION ================= -->
+    <section class="trust-section">
+        <div class="container">
+            <div class="trust-grid">
+                <div class="trust-image-wrap">
+                    <div class="trust-image-box">
+                        <img src="assets/trust.png" alt="Gym layout inspiration">
+                    </div>
+                    <p class="trust-caption">Gym layout inspiration</p>
+                </div>
+
+                <div class="trust-content">
+                    <p class="trust-eyebrow">OUR JOURNEY</p>
+                    <h2 class="trust-title">“Trust built,<br>quality delivered.”</h2>
+                    <p class="trust-desc">
+                        Aiza Multi Gym brings equipment sales and service together in Hindupur. From choosing the first machine to looking after a working gym, our team is based at Lakshmi Complex on Dhanalakshmi Road.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= GYM SETUPS & EXPERIENCE CENTERS ================= -->
+    <section class="setups-section">
+        <div class="container">
+            <h2 class="setups-title">Gym setups &amp; experience centers</h2>
+            <div class="setups-grid">
+                <div class="setup-card">
+                    <span class="setup-number">12,000+</span>
+                    <span class="setup-label">Gyms delivered</span>
+                </div>
+                <div class="setup-card">
+                    <span class="setup-number">100+</span>
+                    <span class="setup-label">Cities covered</span>
+                </div>
+                <div class="setup-card">
+                    <span class="setup-number">5+</span>
+                    <span class="setup-label">Years of experience</span>
+                </div>
+                <div class="setup-card">
+                    <span class="setup-number">100+</span>
+                    <span class="setup-label">Equipment options</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= GYM GALLERY SECTION ================= -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="section-header-row">
+                <h2 class="section-title-dark">Gym gallery</h2>
+                <p class="section-subtitle-dark">Illustrative gym layouts, equipment and service scenes.</p>
+            </div>
+
+            <div class="gallery-grid" id="galleryGrid">
+                <div class="gallery-item span-2" data-index="0">
+                    <div class="gallery-img-box">
+                        <img src="assets/gall1.png" alt="Strength floor">
+                    </div>
+                    <p class="gallery-caption">Strength floor</p>
+                </div>
+                <div class="gallery-item" data-index="1">
+                    <div class="gallery-img-box">
+                        <img src="assets/gall2.png" alt="Cardio zone">
+                    </div>
+                    <p class="gallery-caption">Cardio zone</p>
+                </div>
+                <div class="gallery-item" data-index="2">
+                    <div class="gallery-img-box">
+                        <img src="assets/gall3.png" alt="Free weights">
+                    </div>
+                    <p class="gallery-caption">Free weights</p>
+                </div>
+                <div class="gallery-item" data-index="3">
+                    <div class="gallery-img-box">
+                        <img src="assets/gall4.png" alt="Machine training">
+                    </div>
+                    <p class="gallery-caption">Machine training</p>
+                </div>
+                <div class="gallery-item" data-index="4">
+                    <div class="gallery-img-box">
+                        <img src="assets/gall5.png" alt="Equipment care">
+                    </div>
+                    <p class="gallery-caption">Equipment care</p>
+                </div>
+                <div class="gallery-item span-2" data-index="5">
+                    <div class="gallery-img-box">
+                        <img src="assets/gall6.png" alt="Setup planning">
+                    </div>
+                    <p class="gallery-caption">Setup planning</p>
+                </div>
+                <div class="gallery-item gallery-extra" data-index="6">
+                    <div class="gallery-img-box">
+                        <img src="assets/gall7.png" alt="Gym equipment detail">
+                    </div>
+                    <p class="gallery-caption">Gym equipment detail</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Lightbox Popout -->
+    <div class="lightbox-modal" id="lightboxModal">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close gallery">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+        <button class="lightbox-arrow left" id="lightboxPrev" aria-label="Previous image">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <div class="lightbox-content">
+            <img src="" alt="Gallery Preview" id="lightboxImg">
+        </div>
+        <button class="lightbox-arrow right" id="lightboxNext" aria-label="Next image">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+    </div>
+
+    <!-- ================= GOOGLE REVIEWS SECTION ================= -->
+    <section class="reviews-section">
+        <div class="container">
+            <div class="section-header-row reviews-header">
+                <div>
+                    <h2 class="section-title-dark">Google Reviews</h2>
+                    <p class="section-subtitle-dark">Sample cards preview the layout. Read Aiza's customer reviews on Google.</p>
+                </div>
+                <div class="reviews-actions">
+                    <a href="#" class="btn-primary custom-btn">Read Google reviews</a>
+                    <a href="#" class="write-review-link">Write a review</a>
+                </div>
+            </div>
+
+            <div class="reviews-rows">
+                <!-- Row 1 -->
+                <div class="reviews-marquee-wrap" data-direction="rtl">
+                    <div class="reviews-row">
+                        <div class="review-card">
+                            <div class="review-top">
+                                <span class="quote-mark">“</span>
+                                <span class="stars">★★★★★</span>
+                            </div>
+                            <p class="review-text">The team helped me compare machines for the space I had available.</p>
+                            <div class="review-author">
+                                <span class="avatar av-purple">AK</span>
+                                <div>
+                                    <strong>Amit Kumar</strong>
+                                    <span>Happy Customer</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="review-card">
+                            <div class="review-top">
+                                <span class="quote-mark">“</span>
+                                <span class="stars">★★★★★</span>
+                            </div>
+                            <p class="review-text">I came in with questions about a treadmill and left with a clearer idea of the features I needed.</p>
+                            <div class="review-author">
+                                <span class="avatar av-blue">MP</span>
+                                <div>
+                                    <strong>Meenakshi Patel</strong>
+                                    <span>Happy Customer</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="review-card">
+                            <div class="review-top">
+                                <span class="quote-mark">“</span>
+                                <span class="stars">★★★★★</span>
+                            </div>
+                            <p class="review-text">Seeing how the machines fit together helped me plan a practical training area.</p>
+                            <div class="review-author">
+                                <span class="avatar av-green">DM</span>
+                                <div>
+                                    <strong>Dayanand Mishra</strong>
+                                    <span>Happy Customer</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="review-card">
+                            <div class="review-top">
+                                <span class="quote-mark">“</span>
+                                <span class="stars">★★★★★</span>
+                            </div>
+                            <p class="review-text">We discussed clearance around the machines before settling on a layout.</p>
+                            <div class="review-author">
+                                <span class="avatar av-teal">PK</span>
+                                <div>
+                                    <strong>Parvez Kumar</strong>
+                                    <span>Happy Customer</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Row 2 -->
+                <div class="reviews-marquee-wrap" data-direction="ltr">
+                    <div class="reviews-row">
+                        <div class="review-card">
+                            <div class="review-top">
+                                <span class="quote-mark">“</span>
+                                <span class="stars">★★★★★</span>
+                            </div>
+                            <p class="review-text">Being able to discuss the floor plan made it easier to narrow down the equipment list.</p>
+                            <div class="review-author">
+                                <span class="avatar av-emerald">SR</span>
+                                <div>
+                                    <strong>Sumit Rana</strong>
+                                    <span>Happy Customer</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="review-card">
+                            <div class="review-top">
+                                <span class="quote-mark">“</span>
+                                <span class="stars">★★★★★</span>
+                            </div>
+                            <p class="review-text">I appreciated having one place to discuss both strength equipment and service.</p>
+                            <div class="review-author">
+                                <span class="avatar av-pink">HV</span>
+                                <div>
+                                    <strong>Harman V.</strong>
+                                    <span>Happy Customer</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="review-card">
+                            <div class="review-top">
+                                <span class="quote-mark">“</span>
+                                <span class="stars">★★★★★</span>
+                            </div>
+                            <p class="review-text">Talking through the different weight options helped me decide where to start.</p>
+                            <div class="review-author">
+                                <span class="avatar av-indigo">AS</span>
+                                <div>
+                                    <strong>Ayushi S.</strong>
+                                    <span>Happy Customer</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="review-card">
+                            <div class="review-top">
+                                <span class="quote-mark">“</span>
+                                <span class="stars">★★★★★</span>
+                            </div>
+                            <p class="review-text">I liked having time to compare the cardio options and ask questions about maintenance.</p>
+                            <div class="review-author">
+                                <span class="avatar av-brown">DT</span>
+                                <div>
+                                    <strong>Divyanshu Tiwari</strong>
+                                    <span>Happy Customer</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER SECTION ================= -->
+    <footer class="footer-section">
+        <div class="footer-overlay"></div>
+        <div class="container footer-container">
+            <div class="footer-main">
+                <div class="footer-left">
+                    <img src="assets/aizaLogo.png" alt="Aiza Multi Gym Logo" class="footer-logo">
+                    <h2 class="footer-heading">Talk to Aiza.</h2>
+                    <p class="footer-phone">+91 80191 92618</p>
+                    <div class="footer-contact-row">
+                        <a href="https://wa.me/918019192618" target="_blank" rel="noopener noreferrer" class="btn-primary">Chat on WhatsApp</a>
+                        <a href="mailto:sheikimran78@gmail.com" class="footer-email">sheikimran78@gmail.com</a>
+                    </div>
+                </div>
+
+                <div class="footer-address-card">
+                    <div class="address-card-top">
+                        <span>ADDRESS</span>
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                    <h3>Showroom</h3>
+                    <p>
+                        2nd Floor, Lakshmi Complex, Above SBI Bank, Dhanalakshmi Road, Near Lakshmi Theatre, Hindupur - 515201, Satya Sai district, Andhra Pradesh.
+                    </p>
+                    <a href="#" class="directions-link">Get directions</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>Copyright &copy; 2027 Aiza Multi Gym. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="#">Instagram</a>
+                    <a href="#">Facebook</a>
+                    <a href="#">Google Reviews</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script/script.js"></script>
+</body>
+
+</html>
