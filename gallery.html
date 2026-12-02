@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aiza Multi Gym</title>
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="stylesheet" href="style/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+<header class="site-header overlay-header">
+        <nav class="navbar">
+            <div class="container nav-container">
+                <a href="index.html" class="nav-logo">
+                    <img src="assets/aizaLogo.png" alt="Aiza Multi Gym Logo">
+                </a>
+
+                <ul class="nav-links">
+                    <li><a href="about.html">About us</a></li>
+                    <li><a href="equipment.html">Equipment</a></li>
+                    <li><a href="gym-packages.html">Gym Packages</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact-us.html">Contact us</a></li>
+                </ul>
+
+                <a href="tel:+919811442214" class="nav-cta">Call +91 98114 42214</a>
+
+                <button class="burger-btn" id="burgerBtn" aria-label="Open menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Full-screen Mobile Menu Panel (Top to Bottom) -->
+        <div class="mobile-menu" id="mobileMenu">
+            <div class="mobile-menu-header">
+                <a href="#" class="mobile-menu-logo">
+                    <img src="assets/aizaLogo.png" alt="Aiza Multi Gym Logo">
+                </a>
+                <button class="close-menu-btn" id="closeMenuBtn" aria-label="Close menu">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <ul class="mobile-nav-links">
+                <li><a href="about.html">About us</a></li>
+                <li><a href="equipment.html">Equipment</a></li>
+                <li><a href="gym-packages.html">Gym Packages</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact-us.html">Contact us</a></li>
+            </ul>
+            <a href="tel:+919811442214" class="mobile-nav-cta">Call +91 98114 42214</a>
+        </div>
+    </header>
+
+    <!-- ================= SUBPAGE HERO ================= -->
+    <section class="subpage-hero" style="background-image: url('assets/GalleryBG.jpg');">
+        <div class="subpage-hero-overlay"></div>
+        <div class="container subpage-hero-content">
+            <h1 class="subpage-hero-title">Gallery</h1>
+        </div>
+    </section>
+
+    <!-- ================= GYM GALLERY SECTION ================= -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="section-header-row">
+                <h2 class="section-title-dark">Gym gallery</h2>
+                <p class="section-subtitle-dark"> Photos and videos from Aiza Multi Gym.</p>
+            </div>
+
+            <div class="gallery-collage-grid" id="galleryGrid">
+                <div class="gallery-item collage-tall" data-index="0">
+                    <div class="gallery-img-box"><img src="assets/owner1.webp" alt="Aiza Multi Gym"></div>
+                </div>
+                <div class="gallery-item" data-index="1">
+                    <div class="gallery-img-box"><img src="assets/gym1.webp" alt="Aiza Multi Gym"></div>
+                </div>
+                <div class="gallery-item" data-index="2">
+                    <div class="gallery-img-box"><img src="assets/gym2.webp" alt="Aiza Multi Gym"></div>
+                </div>
+                <div class="gallery-item collage-tall" data-index="3">
+                    <div class="gallery-img-box"><img src="assets/owner2.webp" alt="Aiza Multi Gym"></div>
+                </div>
+                <div class="gallery-item" data-index="4">
+                    <div class="gallery-img-box"><img src="assets/gym3.webp" alt="Aiza Multi Gym"></div>
+                </div>
+                <div class="gallery-item gallery-video-item" data-index="5" data-video="assets/v1.mp4">
+                    <div class="gallery-img-box">
+                        <video src="assets/v1.mp4" muted playsinline preload="metadata"></video>
+                        <span class="video-play-badge"><i class="fa-solid fa-play"></i></span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="6">
+                    <div class="gallery-img-box"><img src="assets/gym4.webp" alt="Aiza Multi Gym"></div>
+                </div>
+                <div class="gallery-item collage-tall" data-index="7">
+                    <div class="gallery-img-box"><img src="assets/owner3.webp" alt="Aiza Multi Gym"></div>
+                </div>
+                <div class="gallery-item" data-index="8">
+                    <div class="gallery-img-box"><img src="assets/gym5.webp" alt="Aiza Multi Gym"></div>
+                </div>
+                <div class="gallery-item gallery-video-item" data-index="9" data-video="assets/v2.mp4">
+                    <div class="gallery-img-box">
+                        <video src="assets/v2.mp4" muted playsinline preload="metadata"></video>
+                        <span class="video-play-badge"><i class="fa-solid fa-play"></i></span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="10">
+                    <div class="gallery-img-box"><img src="assets/gym6.webp" alt="Aiza Multi Gym"></div>
+                </div>
+                <div class="gallery-item collage-tall" data-index="11">
+                    <div class="gallery-img-box"><img src="assets/owner4.webp" alt="Aiza Multi Gym"></div>
+                </div>
+                <div class="gallery-item" data-index="12">
+                    <div class="gallery-img-box"><img src="assets/gym7.webp" alt="Aiza Multi Gym"></div>
+                </div>
+                <div class="gallery-item gallery-video-item" data-index="13" data-video="assets/v3.mp4">
+                    <div class="gallery-img-box">
+                        <video src="assets/v3.mp4" muted playsinline preload="metadata"></video>
+                        <span class="video-play-badge"><i class="fa-solid fa-play"></i></span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="14">
+                    <div class="gallery-img-box"><img src="assets/gym8.webp" alt="Aiza Multi Gym"></div>
+                </div>
+                <div class="gallery-item collage-tall" data-index="15">
+                    <div class="gallery-img-box"><img src="assets/owner5.webp" alt="Aiza Multi Gym"></div>
+                </div>
+                <div class="gallery-item" data-index="16">
+                    <div class="gallery-img-box"><img src="assets/gym9.webp" alt="Aiza Multi Gym"></div>
+                </div>
+                <div class="gallery-item" data-index="17">
+                    <div class="gallery-img-box"><img src="assets/gym10.webp" alt="Aiza Multi Gym"></div>
+                </div>
+                <div class="gallery-item gallery-video-item" data-index="18" data-video="assets/v4.mp4">
+                    <div class="gallery-img-box">
+                        <video src="assets/v4.mp4" muted playsinline preload="metadata"></video>
+                        <span class="video-play-badge"><i class="fa-solid fa-play"></i></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Lightbox Popout -->
+    <div class="lightbox-modal" id="lightboxModal">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close gallery">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+        <button class="lightbox-arrow left" id="lightboxPrev" aria-label="Previous item">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <div class="lightbox-content">
+            <img src="" alt="Gallery Preview" id="lightboxImg">
+            <video src="" controls playsinline id="lightboxVideo" style="display: none;"></video>
+        </div>
+        <button class="lightbox-arrow right" id="lightboxNext" aria-label="Next item">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+    </div>
+    <!-- ================= FOOTER SECTION ================= -->
+    <footer class="footer-section">
+        <div class="footer-overlay"></div>
+        <div class="container footer-container">
+            <div class="footer-main">
+                <div class="footer-left">
+                    <img src="assets/aizaLogo.png" alt="Aiza Multi Gym Logo" class="footer-logo">
+                    <h2 class="footer-heading">Talk to Aiza.</h2>
+                    <p class="footer-phone">+91 80191 92618</p>
+                    <div class="footer-contact-row">
+                        <a href="https://wa.me/918019192618" target="_blank" rel="noopener noreferrer" class="btn-primary">Chat on WhatsApp</a>
+                        <a href="mailto:sheikimran78@gmail.com" class="footer-email">sheikimran78@gmail.com</a>
+                    </div>
+                </div>
+
+                <div class="footer-address-card">
+                    <div class="address-card-top">
+                        <span>ADDRESS</span>
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                    <h3>Showroom</h3>
+                    <p>
+                        2nd Floor, Lakshmi Complex, Above SBI Bank, Dhanalakshmi Road, Near Lakshmi Theatre, Hindupur - 515201, Satya Sai district, Andhra Pradesh.
+                    </p>
+                    <a href="#" class="directions-link">Get directions</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>Copyright &copy; 2027 Aiza Multi Gym. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="#">Instagram</a>
+                    <a href="#">Facebook</a>
+                    <a href="#">Google Reviews</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script/script.js"></script>
+</body>
+
+</html>

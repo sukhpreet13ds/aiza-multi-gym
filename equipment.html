@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aiza Multi Gym</title>
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="stylesheet" href="style/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+<header class="site-header overlay-header">
+        <nav class="navbar">
+            <div class="container nav-container">
+                <a href="index.html" class="nav-logo">
+                    <img src="assets/aizaLogo.png" alt="Aiza Multi Gym Logo">
+                </a>
+
+                <ul class="nav-links">
+                    <li><a href="about.html">About us</a></li>
+                    <li><a href="equipment.html">Equipment</a></li>
+                    <li><a href="gym-packages.html">Gym Packages</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact-us.html">Contact us</a></li>
+                </ul>
+
+                <a href="tel:+919811442214" class="nav-cta">Call +91 98114 42214</a>
+
+                <button class="burger-btn" id="burgerBtn" aria-label="Open menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Full-screen Mobile Menu Panel (Top to Bottom) -->
+        <div class="mobile-menu" id="mobileMenu">
+            <div class="mobile-menu-header">
+                <a href="#" class="mobile-menu-logo">
+                    <img src="assets/aizaLogo.png" alt="Aiza Multi Gym Logo">
+                </a>
+                <button class="close-menu-btn" id="closeMenuBtn" aria-label="Close menu">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <ul class="mobile-nav-links">
+                <li><a href="about.html">About us</a></li>
+                <li><a href="equipment.html">Equipment</a></li>
+                <li><a href="gym-packages.html">Gym Packages</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact-us.html">Contact us</a></li>
+            </ul>
+            <a href="tel:+919811442214" class="mobile-nav-cta">Call +91 98114 42214</a>
+        </div>
+    </header>
+
+    <!-- ================= SUBPAGE HERO ================= -->
+    <section class="subpage-hero" style="background-image: url('assets/eqBG.jpg');">
+        <div class="subpage-hero-overlay"></div>
+        <div class="container subpage-hero-content">
+            <h1 class="subpage-hero-title">Equipment</h1>
+        </div>
+    </section>
+
+    <section class="category-section" id="equipment">
+        <div class="container">
+            <div class="section-header-row">
+                <h2 class="section-title-dark">Product category</h2>
+                <p class="section-subtitle-dark">Select a category to explore equipment for your floor</p>
+            </div>
+
+            <div class="category-grid">
+                <div class="category-points">
+                    <div class="category-point active" data-image="assets/product11.png">
+                        <h3>Strength machines</h3>
+                        <p>Plate-loaded &amp; selectorized machines</p>
+                    </div>
+                    <div class="category-point" data-image="assets/product22.jpg">
+                        <h3>Cardio equipment</h3>
+                        <p>Treadmills, cycles &amp; steppers</p>
+                    </div>
+                    <div class="category-point" data-image="assets/product33.jpg">
+                        <h3>Free weights</h3>
+                        <p>Dumbbells, barbells &amp; racks</p>
+                    </div>
+                </div>
+
+                <div class="category-image-box">
+                    <img src="assets/product11.png" alt="Product Category" id="categoryPreviewImg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="dark-carousel-section">
+        <div class="container">
+            <div class="section-header-row dark-header">
+                <div>
+                    <h2 class="section-title-light">Browse product series</h2>
+                    <p class="section-subtitle-light">Explore our equipment series, built for commercial gyms and home
+                        setups.</p>
+                </div>
+                <div class="carousel-arrows desktop-arrows">
+                    <button class="arrow-btn" id="seriesPrev" aria-label="Previous series">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+                    <button class="arrow-btn" id="seriesNext" aria-label="Next series">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="carousel-wrapper">
+                <button class="mobile-mid-arrow left" id="seriesMobilePrev" aria-label="Previous series">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <div class="carousel-track" id="seriesTrack">
+                    <div class="product-card">
+                        <div class="card-img-box">
+                            <img src="assets/browser1.png" alt="Fuzion Series">
+                        </div>
+                        <p class="card-title">Fuzion Series</p>
+                    </div>
+                    <div class="product-card">
+                        <div class="card-img-box">
+                            <img src="assets/browser2.png" alt="Galaxy Series">
+                        </div>
+                        <p class="card-title">Galaxy Series</p>
+                    </div>
+                    <div class="product-card">
+                        <div class="card-img-box">
+                            <img src="assets/browser3.png" alt="Prestige Series">
+                        </div>
+                        <p class="card-title">Prestige Series</p>
+                    </div>
+                    <div class="product-card">
+                        <div class="card-img-box">
+                            <img src="assets/browser4.png" alt="Endurance Series">
+                        </div>
+                        <p class="card-title">Endurance Series</p>
+                    </div>
+                    <div class="product-card">
+                        <div class="card-img-box">
+                            <img src="assets/browser5.webp" alt="Elite Series">
+                        </div>
+                        <p class="card-title">Elite Series</p>
+                    </div>
+                    <div class="product-card">
+                        <div class="card-img-box">
+                            <img src="assets/browser6.jpg" alt="Pro Series">
+                        </div>
+                        <p class="card-title">Pro Series</p>
+                    </div>
+                </div>
+                <button class="mobile-mid-arrow right" id="seriesMobileNext" aria-label="Next series">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+    <!-- ================= TWO BIG IMAGES SECTION ================= -->
+    <section class="walk-section" id="gallery">
+        <div class="container">
+            <div class="walk-grid">
+                <div class="walk-card">
+                    <img src="assets/walk1.png" alt="Legendary Series">
+                    <div class="walk-overlay">
+                        <h3>Legendary Series</h3>
+                        <p>Commercial strength machines</p>
+                    </div>
+                </div>
+                <div class="walk-card">
+                    <img src="assets/walk2.png" alt="Treadmills">
+                    <div class="walk-overlay">
+                        <h3>Treadmills</h3>
+                        <p>Commercial cardio machines</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= TRENDING PRODUCTS SECTION ================= -->
+    <section class="dark-carousel-section trending-section">
+        <div class="container">
+            <div class="section-header-row dark-header">
+                <div>
+                    <h2 class="section-title-light">Trending products</h2>
+                    <p class="section-subtitle-light">Explore our popular equipment, built for commercial gyms and home
+                        setups.</p>
+                </div>
+                <div class="carousel-arrows desktop-arrows">
+                    <button class="arrow-btn" id="trendingPrev" aria-label="Previous trending">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+                    <button class="arrow-btn" id="trendingNext" aria-label="Next trending">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="carousel-wrapper">
+                <button class="mobile-mid-arrow left" id="trendingMobilePrev" aria-label="Previous trending">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <div class="carousel-track" id="trendingTrack">
+                    <div class="product-card">
+                        <div class="card-img-box">
+                            <img src="assets/trending1.png" alt="Treadmill M900">
+                        </div>
+                        <p class="card-title">Treadmill M900</p>
+                    </div>
+                    <div class="product-card">
+                        <div class="card-img-box">
+                            <img src="assets/trending2.png" alt="Stair Climber">
+                        </div>
+                        <p class="card-title">Stair Climber</p>
+                    </div>
+                    <div class="product-card">
+                        <div class="card-img-box">
+                            <img src="assets/trending3.png" alt="Elliptical E500">
+                        </div>
+                        <p class="card-title">Elliptical E500</p>
+                    </div>
+                    <div class="product-card">
+                        <div class="card-img-box">
+                            <img src="assets/trending4.png" alt="Chest Press Machine">
+                        </div>
+                        <p class="card-title">Chest Press Machine</p>
+                    </div>
+                    <div class="product-card">
+                        <div class="card-img-box">
+                            <img src="assets/trending5.jpg" alt="Commercial Runner">
+                        </div>
+                        <p class="card-title">Commercial Runner</p>
+                    </div>
+                    <div class="product-card">
+                        <div class="card-img-box">
+                            <img src="assets/trending6.jpg" alt="Pro Stepper">
+                        </div>
+                        <p class="card-title">Pro Stepper</p>
+                    </div>
+                </div>
+                <button class="mobile-mid-arrow right" id="trendingMobileNext" aria-label="Next trending">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+    <!-- ================= FOOTER SECTION ================= -->
+    <footer class="footer-section">
+        <div class="footer-overlay"></div>
+        <div class="container footer-container">
+            <div class="footer-main">
+                <div class="footer-left">
+                    <img src="assets/aizaLogo.png" alt="Aiza Multi Gym Logo" class="footer-logo">
+                    <h2 class="footer-heading">Talk to Aiza.</h2>
+                    <p class="footer-phone">+91 80191 92618</p>
+                    <div class="footer-contact-row">
+                        <a href="https://wa.me/918019192618" target="_blank" rel="noopener noreferrer"
+                            class="btn-primary">Chat on WhatsApp</a>
+                        <a href="mailto:sheikimran78@gmail.com" class="footer-email">sheikimran78@gmail.com</a>
+                    </div>
+                </div>
+
+                <div class="footer-address-card">
+                    <div class="address-card-top">
+                        <span>ADDRESS</span>
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                    <h3>Showroom</h3>
+                    <p>
+                        2nd Floor, Lakshmi Complex, Above SBI Bank, Dhanalakshmi Road, Near Lakshmi Theatre, Hindupur -
+                        515201, Satya Sai district, Andhra Pradesh.
+                    </p>
+                    <a href="#" class="directions-link">Get directions</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>Copyright &copy; 2027 Aiza Multi Gym. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="#">Instagram</a>
+                    <a href="#">Facebook</a>
+                    <a href="#">Google Reviews</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script/script.js"></script>
+</body>
+
+</html>

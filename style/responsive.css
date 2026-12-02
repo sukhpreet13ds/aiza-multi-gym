@@ -90,6 +90,11 @@
         grid-template-columns: repeat(2, 1fr);
     }
 
+    .gallery-collage-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 200px;
+    }
+
     .reviews-row {
         grid-template-columns: repeat(2, 1fr);
     }
@@ -97,6 +102,16 @@
     .footer-main {
         flex-direction: column;
         align-items: flex-start;
+    }
+
+    .about-page-grid,
+    .contact-page-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .packages-grid {
+        grid-template-columns: 1fr;
     }
 
     .section-title-dark,
@@ -393,6 +408,43 @@ font-size: 16px;
 
     .gallery-item.span-2 {
         grid-column: span 1;
+    }
+
+    .gallery-collage-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 170px;
+        gap: 12px;
+    }
+
+    /* Subpages */
+    .subpage-hero {
+        min-height: 36vh;
+    }
+
+    .subpage-hero-title {
+        font-size: 42px;
+    }
+
+    .about-page-section,
+    .packages-section,
+    .contact-page-section {
+        padding: 56px 0;
+    }
+
+    .about-page-grid,
+    .contact-page-grid,
+    .packages-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .about-heading,
+    .contact-heading {
+        font-size: 28px;
+    }
+
+    .contact-form-box {
+        padding: 22px 18px;
     }
 
     /* Google Reviews (Horizontal Swipeable + Marquee) */
