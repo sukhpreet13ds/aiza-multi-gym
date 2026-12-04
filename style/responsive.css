@@ -114,6 +114,10 @@
         grid-template-columns: 1fr;
     }
 
+    .packages-grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
     .section-title-dark,
     .section-title-light,
     .plan-title,

@@ -299,4 +299,29 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         }, 25);
     });
+
+    // 7. Scroll-triggered Animate.css fadeInUp on section items
+    const animatedItems = document.querySelectorAll(
+        'section .section-header-row, section .hero-text-box, section .subpage-hero-content, ' +
+        'section .category-point, section .category-image-box, section .product-card, ' +
+        'section .walk-card, section .plan-content, section .process-image-box, ' +
+        'section .accordion-item, section .service-content, section .service-image-box, ' +
+        'section .trust-image-wrap, section .trust-content, section .setup-card, ' +
+        'section .gallery-item, section .review-card, section .package-card, ' +
+        'section .about-page-text, section .about-page-image, section .contact-info-box, ' +
+        'section .contact-form-box, section .legal-container > *'
+    );
+
+    if ('IntersectionObserver' in window && animatedItems.length > 0) {
+        const animObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate__animated', 'animate__fadeInUp');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.12 });
+
+        animatedItems.forEach(el => animObserver.observe(el));
+    }
 });
