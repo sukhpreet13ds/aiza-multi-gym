@@ -432,7 +432,7 @@ font-size: 16px;
     .about-page-section,
     .packages-section,
     .contact-page-section {
-        padding: 56px 0;
+        padding: 56px 0 0 0;
     }
 
     .about-page-grid,
